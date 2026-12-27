@@ -3,7 +3,7 @@
 
 package:
   name: r-rfpermute
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d01d0217f1686bffd1c788e9b74848cfd33127aaabf8b4784c605283f1da860a
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
